@@ -9,6 +9,10 @@
 - I：Isolation，隔离性，如果有多个事务并发执行，每个事务作出的修改必须与其他事务隔离；
 - D：Duration，持久性，即事务完成后，对数据库数据的修改被持久化存储。
 
+### SQLite
+- FMDB: https://github.com/ccgus/fmdb
+- SQLite 可视化工具： https://github.com/sqlitebrowser/sqlitebrowser
+- Frequently Asked Questions：https://www.sqlite.org/faq.html
 
 ## 参考
 - [SQL 事务](https://www.liaoxuefeng.com/wiki/1177760294764384/1179611198786848)
