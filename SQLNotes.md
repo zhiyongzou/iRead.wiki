@@ -14,5 +14,17 @@
 - SQLite 可视化工具： https://github.com/sqlitebrowser/sqlitebrowser
 - Frequently Asked Questions：https://www.sqlite.org/faq.html
 
+#### SQLite 命令
+
+| 命令 | 功能 |
+| :- | :- |
+|CREATE    |  创建一个新的表，一个表的视图，或者数据库中的其他对象|
+|ALTER     |  修改数据库中的某个已有的数据库对象，比如一个表|
+|DROP      |  删除整个表，或者表的视图，或者数据库中的其他对象|
+|INSERT    |  创建一条记录|
+|UPDATE    |  修改记录|
+|DELETE    |  删除记录|
+|SELECT    |  从一个或多个表中检索某些记录|
+
 ## 参考
 - [SQL 事务](https://www.liaoxuefeng.com/wiki/1177760294764384/1179611198786848)
