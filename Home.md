@@ -2,5 +2,5 @@
 
 * [SearchNotes](https://github.com/zhiyongzou/iRead/wiki/SearchNotes)
 * [iRead-UI](https://github.com/zhiyongzou/iRead/wiki/iRead-UI)
-* [EPUB Doc](https://www.w3.org/publishing/epub3/epub-packages.html#sec-introduction)
+* [EPUBNotes](https://github.com/zhiyongzou/iRead/wiki/EPUBNotes)
 * [SQLNotes](https://github.com/zhiyongzou/iRead/wiki/SQLNotes)
