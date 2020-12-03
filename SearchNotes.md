@@ -8,3 +8,4 @@
 4. [黑科技：把第三方 iOS 应用转成动态库](http://blog.imjun.net/posts/convert-iOS-app-to-dynamic-library/)
 5. [How to get my IP address programmatically on iOS/macOS?](https://stackoverflow.com/questions/7072989/how-to-get-my-ip-address-programmatically-on-ios-macos)
 6. [iOS微信安装包瘦身](https://mp.weixin.qq.com/s?__biz=MzAwNDY1ODY2OQ==&mid=207986417&idx=1&sn=77ea7d8e4f8ab7b59111e78c86ccfe66&3rd=MzA3MDU4NTYzMw==&scene=6#rd)
+7. [How do I detect a dual core CPU on iOS?](https://stackoverflow.com/questions/7241936/how-do-i-detect-a-dual-core-cpu-on-ios)
