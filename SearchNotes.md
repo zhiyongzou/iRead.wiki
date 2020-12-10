@@ -10,3 +10,5 @@
 6. [iOS微信安装包瘦身](https://mp.weixin.qq.com/s?__biz=MzAwNDY1ODY2OQ==&mid=207986417&idx=1&sn=77ea7d8e4f8ab7b59111e78c86ccfe66&3rd=MzA3MDU4NTYzMw==&scene=6#rd)
 7. [How do I detect a dual core CPU on iOS?](https://stackoverflow.com/questions/7241936/how-do-i-detect-a-dual-core-cpu-on-ios)
 8. [解读 WWDC19 - SF Symbols 内置图标库](https://swiftcafe.io/post/sf-symbol)
+9. [How to launch an external Process?](https://stackoverflow.com/questions/48333607/how-to-launch-an-external-process)
+10. [macOS App 自动升级实现](https://www.hardcode.today/macos-app-zi-dong-sheng-ji-shi-xian.html)
