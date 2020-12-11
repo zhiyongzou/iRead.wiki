@@ -12,3 +12,4 @@
 8. [解读 WWDC19 - SF Symbols 内置图标库](https://swiftcafe.io/post/sf-symbol)
 9. [How to launch an external Process?](https://stackoverflow.com/questions/48333607/how-to-launch-an-external-process)
 10. [macOS App 自动升级实现](https://www.hardcode.today/macos-app-zi-dong-sheng-ji-shi-xian.html)
+11. [Can I somehow do a synchronous HTTP request via NSURLSession in Swift](https://stackoverflow.com/questions/26784315/can-i-somehow-do-a-synchronous-http-request-via-nsurlsession-in-swift)
