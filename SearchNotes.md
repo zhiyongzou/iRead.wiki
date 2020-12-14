@@ -16,3 +16,4 @@
 12. [Python调用Shell命令](https://www.jianshu.com/p/5d999a668e79)
 13. [中文版 Apple 官方 Swift 教程《The Swift Programming Language》](https://swiftgg.gitbook.io/swift/)
 14. [Xcode Project File Format](http://www.monobjc.net/xcode-project-file-format.html)
+15. [Bash 脚本教程](https://wangdoc.com/bash/index.html)
