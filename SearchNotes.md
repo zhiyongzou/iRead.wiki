@@ -17,3 +17,4 @@
 13. [中文版 Apple 官方 Swift 教程《The Swift Programming Language》](https://swiftgg.gitbook.io/swift/)
 14. [Xcode Project File Format](http://www.monobjc.net/xcode-project-file-format.html)
 15. [Bash 脚本教程](https://wangdoc.com/bash/index.html)
+16. [手把手教你用 AppleScript 模拟鼠标键盘操作，实现 macOS 系统的自动化操作](https://sspai.com/post/43758)
