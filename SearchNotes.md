@@ -19,3 +19,4 @@
 15. [Bash 脚本教程](https://wangdoc.com/bash/index.html)
 16. [手把手教你用 AppleScript 模拟鼠标键盘操作，实现 macOS 系统的自动化操作](https://sspai.com/post/43758)
 17. [do shell script in AppleScript](https://developer.apple.com/library/archive/technotes/tn2065/_index.html)
+18. [Getting Started With Cocoa Scripting](http://www.apeth.net/matt/scriptability/scriptabilityTutorial.html)
