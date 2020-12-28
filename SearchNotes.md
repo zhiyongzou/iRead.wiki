@@ -21,3 +21,5 @@
 17. [do shell script in AppleScript](https://developer.apple.com/library/archive/technotes/tn2065/_index.html)
 18. [Getting Started With Cocoa Scripting](http://www.apeth.net/matt/scriptability/scriptabilityTutorial.html)
 19. [Image Resizing Techniques](https://nshipster.com/image-resizing/)
+20. [Analysis of the Facebook.app for iOS](https://blog.timac.org/2016/1018-analysis-of-the-facebook-app-for-ios/)
+21. [今日头条优化实践： iOS 包大小二进制优化，一行代码减少 60 MB 下载大小](https://mp.weixin.qq.com/s/TnqAqpmuXsGFfpcSUqZ9GQ)
