@@ -23,3 +23,6 @@
 19. [Image Resizing Techniques](https://nshipster.com/image-resizing/)
 20. [Analysis of the Facebook.app for iOS](https://blog.timac.org/2016/1018-analysis-of-the-facebook-app-for-ios/)
 21. [今日头条优化实践： iOS 包大小二进制优化，一行代码减少 60 MB 下载大小](https://mp.weixin.qq.com/s/TnqAqpmuXsGFfpcSUqZ9GQ)
+22. [Ruby 再入门](https://restartruby.com/#_%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB)
+23. [Ruby-china](https://ruby-china.org/)
+24. [浅析 SDWebImage 5.6](https://looseyi.github.io/post/sourcecode-ios/source-code-sdweb-1/)
