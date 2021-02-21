@@ -1,6 +1,7 @@
 # Welcome to the iRead wiki!
 
-* [SearchNotes](https://github.com/zhiyongzou/iRead/wiki/SearchNotes)
-* [iRead-UI](https://github.com/zhiyongzou/iRead/wiki/iRead-UI)
-* [EPUBNotes](https://github.com/zhiyongzou/iRead/wiki/EPUBNotes)
-* [SQLNotes](https://github.com/zhiyongzou/iRead/wiki/SQLNotes)
+## EPUB 相关
+* [EPUB Doc](https://www.w3.org/publishing/epub3/epub-packages.html#sec-introduction)
+* [爱下电子书](https://m.aixdzs.com/)
+
+## iRead UI
